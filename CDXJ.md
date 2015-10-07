@@ -15,3 +15,7 @@ The above railroad diagram illustrates the grammar of the CDXJ format. CDXJ is a
 # Semantics
 
 CDXJ introduces optional @-prefixed special keys to specify metadata, the `@keys` key to specify the field names of the data entries, and the `@id` and the `@context` keys to provision linked-data semantics inspired by JSON-LD.
+
+# Media Type and File Extension
+
+We propose `application/cdxj+ors` as the media type and `.cdxj` as the file extension for the format.
