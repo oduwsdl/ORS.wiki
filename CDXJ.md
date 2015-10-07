@@ -16,6 +16,19 @@ The above railroad diagram illustrates the grammar of the CDXJ format. CDXJ is a
 
 CDXJ introduces optional @-prefixed special keys to specify metadata, the `@keys` key to specify the field names of the data entries, and the `@id` and the `@context` keys to provision linked-data semantics inspired by JSON-LD.
 
+# Example
+
+```
+@context ["http://oduwsdl.github.io/contexts/arhiveprofiles"]
+@id {"uri": "http://archive.org/"}
+@keys ["surt_uri", "year"]
+@meta {"name": "Internet Archive", "year": 1996}
+@meta {"updated_at": "2015-09:03T13:27:52Z"}
+com,cnn)/world - {"urim": {"min": 2, "max": 9, "total": 98}, "urir": 46}
+uk,ac,rpms)/ - {"frequency": 241, "spread": 3}
+uk,co,bbc)/images 2013 {"frequency": 725, "spread": 1}
+```
+
 # Media Type and File Extension
 
 We propose `application/cdxj+ors` as the media type and `.cdxj` as the file extension for the format.
