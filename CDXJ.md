@@ -19,11 +19,11 @@ CDXJ introduces optional @-prefixed special keys to specify metadata, the `@keys
 # Example
 
 ```
-@context ["http://oduwsdl.github.io/contexts/arhiveprofiles"]
-@id {"uri": "http://archive.org/"}
-@keys ["surt_uri", "year"]
-@meta {"name": "Internet Archive", "year": 1996}
-@meta {"updated_at": "2015-09:03T13:27:52Z"}
+!context ["http://oduwsdl.github.io/contexts/arhiveprofiles"]
+!id {"uri": "http://archive.org/"}
+!keys ["surt_uri", "year"]
+!meta {"name": "Internet Archive", "year": 1996}
+!meta {"updated_at": "2015-09-03T13:27:52Z"}
 com,cnn)/world - {"urim": {"min": 2, "max": 9, "total": 98}, "urir": 46}
 uk,ac,rpms)/ - {"frequency": 241, "spread": 3}
 uk,co,bbc)/images 2013 {"frequency": 725, "spread": 1}
